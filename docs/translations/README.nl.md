@@ -122,6 +122,7 @@
   <a href="https://filamentphp.com"><img src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logoColor=white" alt="Filament"></a>
   <a href="https://livewire.laravel.com"><img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire"></a>
   <a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"></a>
+  <a href="https://packagist.org/packages/escalated-dev/escalated-filament"><img src="https://img.shields.io/packagist/v/escalated-dev/escalated-filament?label=Packagist&color=F28D1A&style=for-the-badge&logo=packagist&logoColor=white" alt="escalated-dev/escalated-filament on Packagist"></a>
 </p>
 
 ## Snel aan de slag
