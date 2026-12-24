@@ -60,7 +60,8 @@
                 "PKSA-q46n-4fdk-zjr4": "laravel/framework 11.x advisory; CI compat matrix only (see above).",
                 "PKSA-qzrn-rnz3-85w1": "laravel/framework 11.x advisory; CI compat matrix only (see above).",
                 "PKSA-w7xr-vk7n-rstm": "laravel/framework 11.x advisory; CI compat matrix only (see above).",
-                "PKSA-ndkp-2znf-9m7c": "filament/actions advisory; resolved in Filament 5.5. Retained to ignore the advisory should the CI compat matrix resolve an affected older 5.x. Root config only (CI/test matrix); does not propagate to host apps."
+                "PKSA-ndkp-2znf-9m7c": "filament/actions advisory; resolved in Filament 5.5. Retained to ignore the advisory should the CI compat matrix resolve an affected older 5.x. Root config only (CI/test matrix); does not propagate to host apps.",
+                "PKSA-fzw3-cjhk-3239": "openspout/openspout ODS/XLSX reader DoS; affects every 4.x and is fixed only in 5.x, while every filament/actions 4.x and 5.x requires openspout ^4.23. This package uses no import or export actions. Root config only (CI/test matrix); does not propagate to host apps. Remove once filament/actions allows a fixed openspout."
             }
         }
     },
