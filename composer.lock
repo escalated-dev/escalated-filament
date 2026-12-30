@@ -1156,16 +1156,16 @@
         },
         {
             "name": "escalated-dev/escalated-laravel",
-            "version": "v1.9.26",
+            "version": "v1.9.27.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/escalated-dev/escalated-laravel.git",
-                "reference": "f364a8f0e423f2579b82d83af695edcfc33151ac"
+                "reference": "6b081051e4adfe8ba009df36c6c5a825ec89f333"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/escalated-dev/escalated-laravel/zipball/f364a8f0e423f2579b82d83af695edcfc33151ac",
-                "reference": "f364a8f0e423f2579b82d83af695edcfc33151ac",
+                "url": "https://api.github.com/repos/escalated-dev/escalated-laravel/zipball/6b081051e4adfe8ba009df36c6c5a825ec89f333",
+                "reference": "6b081051e4adfe8ba009df36c6c5a825ec89f333",
                 "shasum": ""
             },
             "require": {
@@ -1222,10 +1222,10 @@
             ],
             "support": {
                 "issues": "https://github.com/escalated-dev/escalated-laravel/issues",
-                "source": "https://github.com/escalated-dev/escalated-laravel/tree/v1.9.26"
+                "source": "https://github.com/escalated-dev/escalated-laravel/tree/v1.9.27.1"
             },
-            "time": "2026-12-19T19:59:04+00:00",
-            "published-time": "2026-12-19T21:35:20+00:00"
+            "time": "2026-12-30T14:30:36+00:00",
+            "published-time": "2026-12-30T15:51:36+00:00"
         },
         {
             "name": "escalated-dev/locale",
