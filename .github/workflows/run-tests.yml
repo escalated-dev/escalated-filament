@@ -52,6 +52,12 @@ jobs:
           if [ "${{ matrix.allow-insecure }}" = "true" ]; then
             composer config audit.block-insecure false
           fi
+          if [ "${{ matrix.php }}" = "8.2" ]; then
+            # openspout 4.33.2 fixes these two reader DoS advisories but needs
+            # PHP 8.3, and filament/actions requires openspout. Accept only them,
+            # only here. See audit.ignore in composer.json.
+            composer config --json --merge audit.ignore '{"PKSA-9jxj-4k5r-h64d": "No fixed release for PHP 8.2; CI compat matrix only.", "PKSA-q68c-y5mx-rvtm": "No fixed release for PHP 8.2; CI compat matrix only."}'
+          fi
           composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" "filament/filament:${{ matrix.filament }}" --no-interaction --no-update
           composer update --prefer-stable --prefer-dist --no-interaction
 
