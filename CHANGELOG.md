@@ -9,8 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
-- Refresh the lock file this package's CI and demo install use, within the existing constraints: Guzzle 8.8.1, eloquent-power-joins 4.4.1, league/commonmark 2.11.4, nette/php-generator 4.2.5 and Symfony 8.2.2 components (http-foundation, http-kernel, mime, html-sanitizer, error-handler, mailer, routing). escalated-laravel 1.9.26 makes onelogin/php-saml a suggestion, so phpseclib is no longer installed here; apps that use SAML should run phpseclib 3.0.60 or later. Update the same packages in your app.
-- openspout/openspout stays on 4.x: its reader DoS advisory (PKSA-fzw3-cjhk-3239) is fixed only in 5.x, and every filament/actions release requires openspout ^4.23. The advisory is ignored in this repository's own Composer config so CI can still resolve; that setting does not reach host apps. This package uses no import or export actions.
+- Refresh the lock file this package's CI and demo install use, within the existing constraints: Livewire 4.4.14 (remote code execution via paginated components), Laravel 13.50.0, Guzzle 8.9.1, eloquent-power-joins 4.4.1, league/commonmark 2.12.1, egulias/email-validator 4.0.7, masterminds/html5 2.15.1, nesbot/carbon 3.17.0, nette/php-generator 4.2.7, nette/utils 4.1.7, openspout 4.33.2 and Symfony 8.2.2 components (http-foundation, http-kernel, mime, html-sanitizer, error-handler, mailer, routing). escalated-laravel 1.9.26 makes onelogin/php-saml a suggestion, so phpseclib is no longer installed here; apps that use SAML should run phpseclib 3.0.60 or later. Update the same packages in your app.
+- openspout/openspout 4.33.2 fixes the known reader DoS advisories but needs PHP 8.3 or later. PHP 8.2 has no fixed release, and every filament/actions release requires openspout ^4.23. PKSA-fzw3-cjhk-3239 is ignored in this repository's own Composer config so CI can still resolve; that setting does not reach host apps. This package uses no import or export actions.
 
 ## [1.4.7] - 2026-11-07
 
